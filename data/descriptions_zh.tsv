@@ -1,0 +1,300 @@
+132750724	codecrafters-io/build-your-own-x	通过亲手实现数据库、编译器等软件，学习常用技术的工作原理。
+21737465	sindresorhus/awesome	按主题索引社区维护的资源清单，可从一个入口查找各领域的工具和学习资料。
+54346799	public-apis/public-apis	按类别整理免费公开 API，方便开发者为应用挑选数据或服务接口。
+1209966933	morluto/rea	用 AI 助手分析应用行为和原生二进制文件，辅助理解已有软件。
+28457823	freeCodeCamp/freeCodeCamp	提供免费的数学、编程与计算机科学课程，并开放学习平台的源码。
+13491895	EbookFoundation/free-programming-books	汇集可免费阅读的编程书籍，便于按语言和主题寻找教材。
+1103012935	openclaw/openclaw	提供能在多平台连接工具并执行日常任务的个人 AI 助手。
+83222441	donnemartin/system-design-primer	用案例和记忆卡学习大型系统设计，也可用来准备系统设计面试。
+85077558	nilbuild/developer-roadmap	用交互式路线图和学习指南梳理不同开发岗位需要掌握的技能。
+60493101	jwasham/coding-interview-university	提供面向软件工程岗位的计算机科学自学与面试准备计划。
+36633370	awesome-selfhosted/awesome-selfhosted	整理可在自己服务器上部署的网络服务和 Web 应用。
+21289110	vinta/awesome-python	按用途整理 Python 工具与库，方便为具体开发任务选型。
+1148788086	mattpocock/skills	提供一套可交给 AI 编程助手使用的软件工程技能文件。
+1073224795	obra/superpowers	用可复用技能组织 AI 辅助软件开发的工作流程。
+1136590548	affaan-m/ECC	为多种编程助手提供可复用的技能、记忆机制和开发配置。
+88011908	practical-tutorials/project-based-learning	按项目整理实践教程，通过完成可运行的作品学习编程。
+1333065091	deepseek-ai/deepseek-harness	提供可用插件扩展的 DeepSeek 智能体运行框架。
+177736533	996icu/996.ICU	集中呈现开发者对“996”工作制度的讨论与相关资料。
+1024554267	NousResearch/hermes-agent	提供可在交互中积累技能、调用工具处理任务的 AI 助手。
+138393139	trimstray/the-book-of-secret-knowledge	汇集命令行速查表、操作手册和工具，便于开发运维时查阅。
+2325298	torvalds/linux	维护 Linux 操作系统内核源码，供开发、编译和研究内核行为。
+10270250	react/react	用组件构建网页和原生应用的用户界面。
+1142983825	multica-ai/andrej-karpathy-skills	用一份 CLAUDE.md 约束编程助手的工作方式，提醒它避开常见编码问题。
+975734319	anomalyco/opencode	提供开源编程助手，协助开发者处理代码任务。
+63476337	TheAlgorithms/Python	用 Python 实现多种算法，供阅读、运行和对照学习。
+787076358	firecrawl/firecrawl	抓取网页并整理为 AI 应用可读取的内容。
+193215554	n8n-io/n8n	通过可视化节点和自定义代码，把多个应用与服务连成自动化流程。
+11730342	vuejs/vue	提供 Vue 2 框架，用组件构建响应式网页界面。
+307260205	yt-dlp/yt-dlp	从命令行下载受支持网站上的音频和视频。
+19415064	ossu/computer-science	将公开课程编排成一条计算机科学自学路径。
+808144141	DigitalPlatDev/FreeDomain	提供免费域名注册入口和学习 DNS 配置的资料。
+1061953414	anthropics/skills	提供智能体技能示例，供开发者参考其结构并编写自己的技能。
+1266797999	DietrichGebert/ponytail	为编程助手提供简化实现的规则，优先复用已有能力并减少多余代码。
+45717250	tensorflow/tensorflow	用开源机器学习框架训练和运行模型。
+233472199	massgravel/Microsoft-Activation-Scripts	汇集 Windows 与 Office 激活及相关故障排查脚本。
+888092115	microsoft/markitdown	把办公文档等文件转换为 Markdown，供阅读和后续文本处理。
+21540759	avelino/awesome-go	按类别收录 Go 语言的框架、库与工具。
+126577260	trekhleb/javascript-algorithms	用 JavaScript 展示算法和数据结构，并附解释与延伸阅读。
+41881900	microsoft/vscode	提供 Visual Studio Code 编辑器的源码，可用于开发和调试软件。
+1197021090	ultraworkers/claw-code	展示由编程智能体维护的 Rust 项目，供观察其开发过程与产物。
+58028038	521xueweihan/HelloGitHub	用中文介绍适合入门和探索的 GitHub 开源项目。
+291137	ohmyzsh/ohmyzsh	通过主题和插件管理 Zsh 终端配置。
+658928958	ollama/ollama	帮助用户启动并运行多种大语言模型。
+614765452	Significant-Gravitas/AutoGPT	提供搭建和运行 AI 智能体的工具，用来组织自动化任务。
+123458551	jackfrued/Python-100-Days	用分阶段的中文教程和练习学习 Python 编程。
+121395510	CyC2018/CS-Notes	整理算法、操作系统、网络和系统设计等技术面试知识。
+14440270	getify/You-Dont-Know-JS	用系列书籍深入讲解 JavaScript 的语言机制。
+31792824	flutter/flutter	用一套开发工具构建移动端等多个平台的应用界面。
+574523116	f/prompts.chat	供社区分享、搜索和收藏 AI 提示词，也可自行部署。
+1062897	github/gitignore	提供按语言和工具整理的 .gitignore 模板，帮助排除无需提交的文件。
+2126244	twbs/bootstrap	提供 HTML、CSS 和 JavaScript 组件，用于制作适配手机和桌面的响应式网页。
+1075372545	msitarzewski/agency-agents	提供按岗位划分的 AI 助手模板，涵盖前端开发、社区运营等工作。
+155220641	huggingface/transformers	提供文本、图像、音频和多模态模型的统一接口，用于训练和推理。
+527591471	AUTOMATIC1111/stable-diffusion-webui	通过网页界面操作 Stable Diffusion 模型生成图像。
+35955666	jlevy/the-art-of-command-line	用一页指南整理命令行的常用操作、实用技巧和示例。
+626805178	langgenius/dify	让团队在同一工作区搭建并部署 AI 智能体工作流和检索增强生成应用。
+721767116	clash-verge-rev/clash-verge-rev	通过图形界面在 Windows、macOS 和 Linux 上管理网络代理。
+701547123	open-webui/open-webui	提供可连接 Ollama、OpenAI API 等模型服务的网页聊天界面。
+132464395	Snailclimb/JavaGuide	面向 Java 和后端面试，讲解计算机基础、数据库、并发、系统设计及 AI 应用开发。
+1031912724	farion1231/cc-switch	用一个跨平台桌面工具集中管理 Claude Code、Codex、OpenCode 等 AI 编程助手。
+937253475	anthropics/claude-code	在终端中用自然语言让 Claude 阅读和解释代码、执行开发任务并处理 Git 操作。
+1106996539	nextlevelbuilder/ui-ux-pro-max-skill	为 AI 助手提供跨平台界面设计与用户体验指导。
+599320067	langflow-ai/langflow	用于搭建并部署由 AI 驱动的智能体和工作流。
+111583593	Genymobile/scrcpy	在电脑上显示 Android 设备的屏幕并操控设备。
+1200597263	Graphify-Labs/graphify	把源码、文档、数据库结构和配置文件整理为可查询的知识图谱。
+1042367133	github/spec-kit	提供规格驱动开发工具，帮助开发者从需求规格推进软件实现。
+552661142	langchain-ai/langchain	帮助开发者把语言模型与工具组合起来，构建 AI 智能体应用。
+1183888342	stablyai/orca	通过桌面、手机或远程运行环境，使用已有订阅运行和管理多个 AI 助手。
+589831718	Comfy-Org/ComfyUI	通过可连接的节点搭建和运行扩散模型工作流，并提供可供程序调用的接口。
+6498492	airbnb/javascript	整理 JavaScript 的编码风格与示例，供团队统一代码写法。
+770153867	harry0703/MoneyPrinterTurbo	根据主题或关键词，利用大模型和自动化流程生成短视频。
+793375104	Shubhamsaboo/awesome-llm-apps	汇集可参考的开源 AI 智能体、智能体技能和检索增强生成应用示例。
+157616880	iptv-org/iptv	按播放列表整理世界各地公开可访问的网络电视频道。
+943398999	x1xhlol/system-prompts-and-models-of-ai-tools	汇集维护者整理的多款 AI 产品系统提示词、工具和模型资料，供对照查阅。
+32484381	ripienaar/free-for-dev	列出为开发和运维人员提供免费额度的云基础设施、平台及软件服务。
+70107786	vercel/next.js	用于开发基于 React 的网页和全栈 Web 应用。
+62607227	yangshun/tech-interview-handbook	为软件工程师备考技术面试整理编程练习和复习资料。
+1179264259	garrytan/gstack	为编程智能体提供代码审查、质量检查、危险命令防护和附带验证记录的提交流程。
+1039520	ytdl-org/youtube-dl	在命令行中从 YouTube 等视频网站下载视频。
+184456251	microsoft/PowerToys	为 Windows 提供一组提升操作效率和自定义桌面体验的实用工具。
+23096959	golang/go	提供 Go 编程语言的源码与编译工具，用于构建和运行 Go 程序。
+965415649	openai/codex	在终端里使用 AI 编程助手阅读和修改项目代码。
+612354784	ggml-org/llama.cpp	以 C 和 C++ 实现大语言模型推理，便于在本地设备上运行模型。
+231283452	excalidraw/excalidraw	在虚拟白板上绘制手绘风格的示意图和流程图。
+241576270	labuladong/fucking-algorithm	以 LeetCode 题目讲解算法思路、解题步骤及其原理。
+561730219	krahets/hello-algo	用动画图解和可运行的多语言代码实例讲解数据结构与算法。
+299354207	rustdesk/rustdesk	提供可自行部署的开源远程桌面，用于通过网络操作另一台计算机。
+1197515131	VoltAgent/awesome-design-md	把常见品牌的界面设计规则整理成 DESIGN.md 文件，供编程助手参考并生成相近风格的界面。
+585146387	shadcn-ui/ui	提供可组合、可定制且兼顾无障碍的界面组件，便于构建自己的组件库。
+112507086	Chalarangelo/30-seconds-of-code	通过短篇文章与代码示例讲解编程技巧。
+20580498	kubernetes/kubernetes	自动调度和管理容器化应用，协调它们在集群中的部署与运行。
+55076063	Hack-with-Github/Awesome-Hacking	按主题汇集供安全研究人员和渗透测试人员查阅的信息安全资源清单。
+29028775	react/react-native	用 React 开发原生应用，让开发者用熟悉的组件方式编写移动界面。
+1035029907	earendil-works/pi	为开发 AI 智能体提供统一模型接口、任务循环、终端界面和编程助手命令行工具。
+655806940	microsoft/generative-ai-for-beginners	通过 21 节入门课程讲解如何使用生成式 AI 构建应用。
+909213664	TauricResearch/TradingAgents	提供多智能体金融研究框架，用于研究和模拟交易决策。
+1201173969	JuliusBrussee/caveman	借助智能体技能和本地代理缩短回答、压缩工具输出，以减少编程助手消耗的词元。
+1162099055	Leonxlnx/taste-skill	用视觉指导、参考图和浏览器检查帮助编程助手设计网页界面。
+9384267	electron/electron	用 JavaScript、HTML 和 CSS 构建跨平台桌面应用。
+27193779	nodejs/node	提供 JavaScript 运行环境，用于在浏览器之外运行服务端程序和命令行工具。
+724712	rust-lang/rust	用 Rust 语言及其编译器开发注重可靠性和运行效率的软件。
+881458615	browser-use/browser-use	为 AI 智能体提供操作浏览器、执行网页任务的基础工具。
+199570071	2dust/v2rayN	在 Windows、Linux 和 macOS 上用图形界面配置和使用多种网络代理核心。
+1158722119	addyosmani/agent-skills	为 AI 编程助手提供可复用的软件工程技能。
+1206390571	debpalash/VoiceStudio	在本机克隆和设计声音，制作视频配音、语音转写与有声书。
+15634981	godotengine/godot	用同一套开源引擎开发跨平台的二维和三维游戏。
+1048065319	thedotmack/claude-mem	记录并压缩编程助手的会话内容，在后续会话中调取相关上下文。
+455229168	immich-app/immich	在自己的服务器上存储和管理照片与视频。
+1097346685	pbakaus/impeccable	为编程助手提供设计指令，用于调整界面、审查设计并找出需改进之处。
+162998479	sherlock-project/sherlock	按用户名查询多个社交平台上的公开账号。
+576201	mrdoob/three.js	用 JavaScript 在网页上创建和呈现三维图形。
+63539055	jaywcjlove/awesome-mac	按类别整理 macOS 软件，方便查找合适的应用。
+14098069	justjavac/free-programming-books-zh_CN	汇集可免费阅读的中文编程书籍。
+1170821064	paperclipai/paperclip	集中管理工作中使用的多个 AI 智能体。
+1165277268	Panniantong/Agent-Reach	让 AI 智能体通过命令行搜索和读取多个社交网站与内容平台。
+214587193	supabase/supabase	提供基于 PostgreSQL 的开发平台，为网页、移动和 AI 应用配置数据库。
+943149	d3/d3	用 SVG、Canvas 和 HTML 将数据绘制成交互图表。
+537603333	openai/whisper	用语音识别模型将录音转成文字。
+196701619	tauri-apps/tauri	将 Web 前端打包为桌面和移动应用。
+15204860	papers-we-love/papers-we-love	收集计算机科学论文，供读者共同阅读和讨论。
+20929025	microsoft/TypeScript	为 JavaScript 添加静态类型检查，并将 TypeScript 代码编译为 JavaScript。
+48378947	fatedier/frp	用反向代理让外部用户访问位于 NAT 或防火墙之后的本地服务。
+1223170290	nexu-io/open-design	为团队和 AI 智能体提供本地优先的设计工作区，可共同制作原型、网页和演示文稿。
+968197216	google-gemini/gemini-cli	在终端中使用 Gemini 智能体处理任务。
+23088740	axios/axios	在浏览器或 Node.js 中通过 Promise 接口发送 HTTP 请求。
+669879380	rasbt/LLMs-from-scratch	通过逐步实践，用 PyTorch 从零实现类似 ChatGPT 的大语言模型。
+152870372	ruanyf/weekly	以中文周刊形式整理和分享科技资讯。
+133442384	denoland/deno	提供运行 JavaScript 和 TypeScript 程序的环境。
+872119017	D4Vinci/Scrapling	以同一框架编写单次网页抓取请求和多页面爬取任务。
+65600975	pytorch/pytorch	在 Python 中使用张量、GPU 加速和动态神经网络开发机器学习模型。
+997737944	ruvnet/RuView	用普通 Wi-Fi 信号进行空间感知、人员存在检测及生命体征研究。
+103633984	goldbergyoni/nodebestpractices	汇集 Node.js 应用开发的实践建议。
+100060912	microsoft/terminal	提供 Windows Terminal 终端应用和传统 Windows 控制台宿主的源代码。
+160919119	fastapi/fastapi	用 Python 搭建和提供 Web API。
+908531752	deepseek-ai/DeepSeek-V3	提供 DeepSeek-V3 语言模型的下载入口和本地运行指南。
+243950408	Anduin2017/HowToCook	用面向程序员的分步食谱指导在家做饭。
+16408992	neovim/neovim	提供可扩展的 Vim 系文本编辑器，供开发者编辑代码并配置插件。
+63537249	react/create-react-app	通过一条命令初始化 React 网页应用的开发环境。
+1211139949	tt-a1i/archify	将想法、计划或代码库整理成交互图表和单页说明。
+173228436	NationalSecurityAgency/ghidra	提供软件逆向工程框架，用于分析编译后的程序。
+578822531	localsend/localsend	在不同操作系统的设备之间通过本地网络传送文件。
+24195339	angular/angular	提供构建 Web 应用的 Angular 框架。
+221981891	microsoft/playwright	用统一接口自动操作 Chromium、Firefox 和 WebKit，测试网页功能。
+1174820787	karpathy/autoresearch	让 AI 智能体在单块 GPU 上自动开展 nanochat 训练实验。
+101296881	mtdvio/every-programmer-should-know	整理软件开发者可查阅的技术知识与学习资料。
+34526884	ant-design/ant-design	为企业应用提供设计规范和 React 界面组件。
+1006414368	OpenCut-app/OpenCut	提供开源视频编辑器，用于剪辑视频。
+23083156	mui/material-ui	为 React 应用提供遵循 Material Design 的界面组件。
+106017343	tailwindlabs/tailwindcss	通过组合 CSS 工具类为网页界面设置样式。
+695864515	hacksider/Deep-Live-Cam	用单张人像为视频生成换脸效果，支持实时处理。
+172562475	florinpop17/app-ideas	收集可动手实现的应用项目题目，供开发者练习编程。
+896335270	punkpeye/awesome-mcp-servers	汇集可接入模型上下文协议（MCP）的服务器项目。
+33614304	nvbn/thefuck	识别上一条终端命令中的常见错误并给出修正。
+599547518	vllm-project/vllm	为大语言模型提供推理引擎和在线服务组件。
+594155488	Stirling-Tools/Stirling-PDF	提供 PDF 编辑工具，供用户在不同设备上处理文档。
+311525798	microsoft/Web-Dev-For-Beginners	用十二周、二十四节课讲授 Web 开发基础。
+32689863	3b1b/manim	用代码制作讲解数学概念的动画。
+357728969	oven-sh/bun	将 JavaScript 运行环境、打包器、测试工具和包管理器整合在一起。
+612230	nvm-sh/nvm	在命令行中安装、管理和切换多个 Node.js 版本。
+340547520	zed-industries/zed	提供支持多人协作的代码编辑器。
+1255180606	odysseus-dev/odysseus	在自己的服务器上部署 AI 工作区。
+90796663	puppeteer/puppeteer	通过 JavaScript 接口自动操作 Chrome 和 Firefox 浏览器。
+1182081931	Egonex-AI/Understand-Anything	将代码组织成交互式知识图谱，供开发者探索、搜索和提问。
+382496361	louislam/uptime-kuma	在自己的服务器上部署服务可用性监控。
+730534580	infiniflow/ragflow	为面向智能体的应用提供检索增强生成和上下文管理。
+22790488	iluwatar/java-design-patterns	以 Java 示例展示软件设计模式的实现。
+771302083	OpenHands/OpenHands	用 AI 智能体辅助完成软件开发任务。
+74791366	ryanmcdermott/clean-code-javascript	用 JavaScript 示例说明如何编写易读、易维护的代码。
+1177402105	heygen-com/hyperframes	通过 HTML 描述视频内容，借助编辑器或编程助手剪辑素材并导出 MP4。
+262296122	PaddlePaddle/PaddleOCR	从图片或 PDF 中识别文字并提取结构化文档数据。
+699532645	astral-sh/uv	用同一工具管理 Python 软件包和项目依赖。
+12888993	home-assistant/core	在本地整合和自动控制智能家居设备。
+343965132	microsoft/ML-For-Beginners	提供面向初学者的经典机器学习课程、练习和测验。
+890668799	modelcontextprotocol/servers	提供模型上下文协议（MCP）服务器的参考实现。
+1385896447	Ebony-Vinyl/dsh-our-free-model	为 dsh 提供接入多种 AI 模型的插件。
+919443098	deepseek-ai/DeepSeek-R1	提供 DeepSeek-R1 系列推理模型及蒸馏版本，用于数学、编程和推理任务。
+44882201	MunGell/awesome-for-beginners	汇集适合初学者参与的开源项目。
+4164482	django/django	用 Python 框架开发 Web 应用。
+54173593	storybookjs/storybook	在独立环境中开发、记录和测试界面组件。
+5108051	opencv/opencv	提供计算机视觉算法库，用于开发图像和视频分析应用。
+1157102282	cheaper-inference/OmniRoute	用统一网关连接多个 AI 模型服务，并在配额不足时切换服务商。
+693342566	ByteByteGoHq/system-design-101	通过图示和通俗解释讲解系统设计，供学习和面试准备使用。
+1130564872	koala73/worldmonitor	将地缘政治、航运和市场等全球动态汇集到仪表盘，并提供数据接口。
+26066727	mermaid-js/mermaid	将文本描述转换为流程图、时序图等图表。
+14712850	syncthing/syncthing	在多台设备之间持续同步文件。
+1181927	bitcoin/bitcoin	提供用于集成和测试 Bitcoin Core 节点软件的代码。
+11180687	gohugoio/hugo	将内容和模板生成为静态网站。
+74293321	sveltejs/svelte	提供构建交互式网页界面的 Svelte 框架。
+88464704	PanJiaChen/vue-element-admin	提供基于 Vue 的后台管理界面模板。
+20904437	gin-gonic/gin	用 Go 构建 HTTP 接口、Web 应用和微服务。
+612344730	ChatGPTNextWeb/NextChat	提供跨平台的 AI 聊天界面，可与不同模型对话。
+1139971460	rtk-ai/rtk	作为命令行代理精简常见开发命令的输出，减少传入语言模型的词元数。
+1052050442	datawhalechina/hello-agents	通过中文教程讲解并实践从零构建 AI 智能体。
+798201435	unclecode/crawl4ai	为 AI 智能体抓取和提取网页内容，可自行部署爬虫。
+1104332987	666ghj/MiroFish	提供用于模拟与预测的群体智能引擎。
+212639071	bregman-arie/devops-exercises	用练习和面试题学习 Linux、容器、云平台等运维技术。
+1153130349	pingdotgg/t3code	从电脑或手机上操作 Claude Code、Codex 等编程助手。
+643445235	lobehub/lobehub	将 AI 智能体加入团队使用的聊天环境并分配工作。
+979115477	bytedance/deer-flow	结合工具、记忆和子智能体，执行需要多个步骤的研究、编程和创作任务。
+1201476594	career-ops-hq/career-ops	扫描招聘岗位、对照简历评估匹配度，并协助准备申请材料和跟踪进度。
+47018239	DopplerHQ/awesome-interview-questions	按主题收集技术面试题库，方便查找练习题。
+1863329	laravel/laravel	用 PHP 框架 Laravel 搭建网站和 Web 应用。
+231865705	TapXWorld/ChinaTextbook	汇集小学、中学与大学阶段的 PDF 教材。
+655099582	mlabonne/llm-course	用学习路线和可运行的 Colab 笔记本引导读者入门大语言模型。
+71583602	Developer-Y/cs-video-courses	按课程整理计算机科学的视频讲座。
+127988011	macrozheng/mall	提供基于 Spring Boot 的商城示例，涵盖前台购物、订单流程和后台管理。
+1195360525	OpenMontageInc/OpenMontage	用 AI 助手协调视频制作流程，调用工具处理不同制作环节。
+145553672	fighting41love/funNLP	汇集中文自然语言处理的语料、词典和工具，供分词、信息抽取等任务使用。
+13807606	junegunn/fzf	在命令行中用模糊匹配快速筛选文件名或其他文本条目。
+765083837	opendatalab/MinerU	将 PDF、Office 等文档转换成适合大语言模型读取的 Markdown 或 JSON。
+52631841	realworld-apps/realworld	用多种前后端技术实现同一款文章发布应用，方便对照学习全栈开发。
+257485422	vitejs/vite	为前端项目提供本地开发服务器和生产构建工具。
+134017286	jesseduffield/lazygit	用终端图形界面查看 Git 变更、暂存文件和管理提交。
+71220757	swisskyrepo/PayloadsAllTheThings	按主题整理 Web 应用安全测试与安全竞赛参考资料。
+2561582	animate-css/animate.css	为网页提供可跨浏览器使用的 CSS 动画效果。
+101138315	d2l-ai/d2l-zh	用可运行的示例向中文读者讲解深度学习。
+995029641	ruvnet/ruflo	组织多个 AI 助手协作执行任务，并构建带有记忆和检索能力的对话系统。
+1398080271	storytold/photocraft	用纯 Rust 编写的开源照片编辑器处理图片。
+254832799	Z4nzu/hackingtool	集中整理多种信息安全工具。
+26500787	tonsky/FiraCode	为代码编辑器提供带编程连字的等宽字体。
+6296790	spring-projects/spring-boot	简化基于 Spring 的应用和后端服务的创建与配置。
+1113573066	hugohe3/ppt-master	把文档或主题转换成可编辑的 PowerPoint，支持图表、演讲备注和模板。
+10744183	netdata/netdata	集中查看基础设施及应用的指标、日志、调用链和网络状态。
+718741813	abi/screenshot-to-code	把界面截图转换成 HTML、Tailwind、React 或 Vue 等前端代码。
+895508656	microsoft/ai-agents-for-beginners	用分课教程带初学者构建 AI 智能体。
+519859998	toeverything/AFFiNE	将知识库、计划和内容创作整合在一个可定制的开源工作区中。
+1185590488	rohitg00/ai-engineering-from-scratch	用循序渐进的项目练习学习 AI 工程，从构建应用到交付使用。
+246335987	ventoy/Ventoy	制作可用于启动电脑的 USB 启动盘。
+1273427276	cloudflare/security-audit-skill	为编程助手提供分阶段的软件安全审计流程，并输出结构化发现。
+1129940957	headroomlabs-ai/headroom	压缩工具输出、日志、文件和检索片段，减少发送给大语言模型的文本量。
+1010681419	shareAI-lab/learn-claude-code	通过从零构建精简版 Claude Code 风格助手，学习编程智能体的工作机制。
+203587744	hoppscotch/hoppscotch	在网页、桌面或命令行环境中开发和测试 API，可自托管。
+1078079172	ComposioHQ/awesome-claude-skills	收集 Claude 技能、工具及资源，帮助定制 AI 工作流程。
+725205304	unslothai/unsloth	通过本地图形界面运行和训练大语言模型与扩散模型。
+26898879	awesomedata/awesome-public-datasets	按主题整理公开数据集，方便研究人员查找可用数据。
+579082810	dair-ai/Prompt-Engineering-Guide	汇集提示词工程、上下文工程、检索增强生成和智能体的课程与示例。
+13233158	obsproject/obs-studio	用 OBS Studio 捕获屏幕、录制视频或进行直播。
+172953845	coder/code-server	在浏览器中使用运行在服务器上的 VS Code 编辑环境。
+222751131	Asabeneh/30-Days-Of-Python	按 30 个学习单元练习 Python 编程，可自行安排进度。
+377496562	AppFlowy-IO/AppFlowy	在开源协作工作区内组织团队项目、知识文档和 AI 辅助任务。
+278335273	anuraghazra/github-readme-stats	为 GitHub 的 README 动态生成账户或仓库统计卡片。
+29207621	caddyserver/caddy	运行支持自动 HTTPS 和多版本 HTTP 协议的跨平台 Web 服务器。
+1137078255	colbymchenry/codegraph	在本地建立随代码更新的知识图谱，供编程助手查询项目结构。
+151834062	doocs/advanced-java	以面试问答整理 Java 后端进阶知识，涵盖高并发、分布式和微服务等主题。
+1140843380	mvanhorn/last30days-skill	让 AI 助手跨社区和网页收集近期主题资料并整理摘要。
+507775	elastic/elasticsearch	通过 REST 接口使用分布式搜索引擎存储和检索数据。
+1032808806	usestrix/strix	用 AI 辅助团队检查其应用的安全缺陷并整理修复线索。
+81598961	python/cpython	提供 Python 语言的 CPython 解释器源码。
+15111821	grafana/grafana	把来自多个系统的指标、日志和调用链整理成可视化监控面板。
+1359648985	eternity4719/HowToLiveBetter	汇编健康、理财、就业、家庭等生活决策的资料，并标注成本和依据。
+156018	redis/redis	为应用提供内存缓存、常用数据结构及文档和向量查询。
+22887094	tesseract-ocr/tesseract	用开源光学字符识别引擎从图像中识别文字。
+51117837	tensorflow/models	提供使用 TensorFlow 构建的模型及配套示例。
+468576060	openai/openai-cookbook	用示例代码和指南演示 OpenAI API 的常见用法。
+619959033	nomic-ai/gpt4all	在本地设备上运行大语言模型。
+22067521	ocornut/imgui	用依赖较少的 C++ 库为程序构建图形界面。
+1212769188	cathrynlavery/diagram-design	帮助编程助手把内容排成可独立打开的 HTML 和 SVG 图解。
+80945428	nestjs/nest	用 TypeScript 和 Node.js 构建后端 API 与服务。
+274495425	remotion-dev/remotion	通过 React 组件编写并生成视频。
+3470471	FortAwesome/Font-Awesome	为网页和应用提供 SVG 图标、图标字体及相应的 CSS 工具。
+18408635	chrislgarry/Apollo-11	保存阿波罗 11 号指令舱和登月舱导航计算机的原始程序代码。
+419347358	PKUFlyingPig/cs-self-learning	为自学计算机科学的读者整理学习路径和课程资源。
+1062356571	tw93/Mole	通过命令行或原生应用清理 Mac 与 Windows 电脑中的冗余文件。
+160640094	MisterBooo/LeetCodeAnimation	用动画逐步展示 LeetCode 算法题的解题思路。
+646410686	hiyouga/LlamaFactory	通过统一工具微调多种大语言模型和视觉语言模型。
+1032459340	Fission-AI/OpenSpec	用需求规格组织 AI 编程助手的软件开发流程。
+115478820	binhnguyennus/awesome-scalability	整理大规模系统设计中有关扩展能力、可靠性和性能的架构模式。
+83999700	sdmg15/Best-websites-a-programmer-should-visit	按用途整理程序员可参考的网站。
+1136666433	blader/humanizer	用智能体技能调整文稿措辞，减少常见的机器生成文风。
+323048702	openbq-org/OpenBB	为分析师、量化研究者和 AI 助手提供开放的数据分析平台。
+1144520675	Alishahryar1/free-claude-code	从终端、编辑器或浏览器接入多种 AI 编程助手和模型。
+39464018	apache/superset	用交互图表和仪表盘探索、分析和呈现数据。
+14747598	typicode/json-server	用 JSON 数据快速搭建供前端开发或测试使用的模拟 REST API。
+77213120	Eugeny/tabby	提供用于命令行交互的终端应用。
+1131513930	ZhuLinsen/daily_stock_analysis	汇集多市场行情和新闻，借助大语言模型生成股票分析看板与通知。
+22670857	enaqx/awesome-react	收集 React 生态中的工具、库和学习资源。
+596892	pallets/flask	用轻量级 Python 框架开发 Web 应用。
+53809090	juliangarnier/anime	用 JavaScript 为网页元素制作动画。
+3482588	danielmiessler/SecLists	汇集信息安全评估中使用的分类参考清单。
+21872392	josephmisiti/awesome-machine-learning	按技术领域汇集机器学习框架、软件库和工具。
+107111421	thedaviddias/Front-End-Checklist	为开发者和 AI 助手提供检查现代网页开发事项的清单。
+21935031	fffaraz/awesome-cpp	按主题汇集 C++ 和 C 的框架、软件库与学习资源。
+834369920	jingyaogong/minimind	用小规模语言模型示例演示从零训练的步骤。
+1185389803	ai-job-search-dev/ai-job-search	帮助求职者在本地评估职位、调整简历、撰写求职信并准备面试。
+619859161	twitter/the-algorithm	提供 X 推荐算法的源码，供读者了解其设计。
+976921297	asgeirtj/system_prompts_leaks	整理维护者称来自多种 AI 产品的系统提示词，供文本比较。
+641656392	unionlabs/union	提供基于零知识证明的跨链协议，支持去中心化金融场景中的链间连接。
+43441403	strapi/strapi	用可定制的无头内容管理系统维护内容，并供前端应用调用。
+523379232	CompVis/stable-diffusion	用潜空间扩散模型根据文字描述生成图像。
+44571718	vuejs/awesome-vue	汇集 Vue.js 相关项目、工具和学习资源。
+26689598	prakhar1989/awesome-courses	整理适合学习计算机科学的大学课程。
+163883279	nektos/act	在本地运行和检查 GitHub Actions 工作流。
+1861458	hakimel/reveal.js	用 HTML 和浏览器制作、展示演示文稿。
+7691631	moby/moby	提供可组合的开源组件，用于构建基于容器的系统。
+23357588	protocolbuffers/protobuf	用 Protocol Buffers 定义和序列化结构化数据，供不同程序交换。
+651517185	NanmiCoder/MediaCrawler	提供采集多个中文内容平台公开帖子、文章及评论的工具。
+824874689	cline/cline	将 AI 编程助手作为命令行工具、编辑器扩展或 SDK 使用。
+121898717	dani-garcia/vaultwarden	用 Rust 实现可自行托管的 Bitwarden 兼容服务端。
+616372661	binary-husky/gpt_academic	通过大语言模型辅助论文阅读、翻译、润色和代码项目分析。
+3638964	ansible/ansible	自动执行应用部署、系统维护、网络配置和云资源管理任务。
