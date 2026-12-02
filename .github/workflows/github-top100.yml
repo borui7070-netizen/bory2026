@@ -1,0 +1,114 @@
+name: GitHub 高星项目 Top 100 追踪
+
+on:
+  schedule:
+    - cron: '15 0 1 * *'
+      timezone: &report_timezone America/Los_Angeles
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 报告周期（config 沿用项目配置）
+        type: choice
+        default: config
+        options:
+          - config
+          - both
+          - monthly
+          - quarterly
+      period:
+        description: 快照月份 YYYY-MM（留空取当前月，历史月份须已有快照）
+        type: string
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: github-top100-snapshot
+  cancel-in-progress: false
+
+jobs:
+  track:
+    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        shell: bash
+    env:
+      DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+      SCHEDULE_TIMEZONE: *report_timezone
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+
+      - name: 核对报告与调度时区
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+          timezone = json.loads(Path("tracker_config.json").read_text())["timezone"]
+          if timezone != os.environ["SCHEDULE_TIMEZONE"]:
+              raise SystemExit(f"时区不一致，请同步修改 tracker_config.json 与工作流的 timezone（当前配置为 {timezone}）。")
+          PY
+
+      - name: 采集快照并生成选定的报告
+        id: tracker
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          REPORT_MODE: ${{ inputs.mode }}
+          PERIOD: ${{ inputs.period }}
+        run: |
+          args=(run)
+          if [[ -n "$REPORT_MODE" && "$REPORT_MODE" != config ]]; then
+            args+=(--mode "$REPORT_MODE")
+          fi
+          if [[ -n "$PERIOD" ]]; then
+            args+=(--period "$PERIOD")
+          fi
+          python3 track.py "${args[@]}"
+
+      - name: 保存确认快照并写回已核验的报告
+        if: ${{ !cancelled() && (steps.tracker.outcome == 'success' || steps.tracker.outcome == 'failure') }}
+        env:
+          TRACKER_OUTCOME: ${{ steps.tracker.outcome }}
+        run: |
+          recovery="$RUNNER_TEMP/top100-recovery"
+          mkdir -p "$recovery"
+          if [[ -d data/diagnostics ]]; then
+            git ls-files --others -z -- ':(glob)data/diagnostics/*.json' |
+              xargs -0 -r cp --parents -t "$recovery" --
+          fi
+
+          # Confirmed snapshots are append-only. A report failure may still leave a valid new snapshot.
+          git diff --exit-code HEAD -- data/snapshots
+          paths=(':(glob)data/snapshots/*.json')
+          if [[ "$TRACKER_OUTCOME" == success ]]; then
+            paths+=(':(glob)data/translations/*.json' ':(glob)reports/monthly/*.md' ':(glob)reports/monthly/*.csv'
+                    ':(glob)reports/quarterly/*.md' ':(glob)reports/quarterly/*.csv')
+          fi
+          git ls-files --others --modified --exclude-standard --deduplicate -z -- "${paths[@]}" > "$RUNNER_TEMP/top100-files"
+          while IFS= read -r -d '' path; do
+            cp --parents -- "$path" "$recovery"
+            git add -- "$path"
+          done < "$RUNNER_TEMP/top100-files"
+          if git diff --cached --quiet; then
+            echo "没有待写回的变更。" >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "更新 GitHub 高星项目快照与报告"
+          git push origin "HEAD:refs/heads/$DEFAULT_BRANCH"
+          git show --stat -1 >> "$GITHUB_STEP_SUMMARY"
+
+      - name: 保留失败诊断和本次待恢复文件
+        if: failure()
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        with:
+          name: top100-recovery-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/top100-recovery/
+          if-no-files-found: ignore
+          retention-days: 30
